@@ -1,0 +1,13 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #13233f;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}

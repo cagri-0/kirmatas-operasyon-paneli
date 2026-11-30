@@ -1,0 +1,3130 @@
+{
+  "_note": "Schema-shaped synthetic examples, not connected fixtures or live data. Replace example strings and IDs as needed.",
+  "operations": {
+    "login": {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "response": {
+        "accessToken": "example",
+        "tokenType": "Bearer",
+        "expiresIn": 1,
+        "user": {
+          "id": 1,
+          "username": "example",
+          "fullName": "example",
+          "role": "ADMIN",
+          "active": true,
+          "version": 0
+        }
+      },
+      "request": {
+        "username": "example",
+        "password": "example"
+      }
+    },
+    "refreshToken": {
+      "method": "POST",
+      "path": "/api/v1/auth/refresh",
+      "status": 200,
+      "response": {
+        "accessToken": "example",
+        "tokenType": "Bearer",
+        "expiresIn": 1,
+        "user": {
+          "id": 1,
+          "username": "example",
+          "fullName": "example",
+          "role": "ADMIN",
+          "active": true,
+          "version": 0
+        }
+      }
+    },
+    "logout": {
+      "method": "POST",
+      "path": "/api/v1/auth/logout",
+      "status": 204
+    },
+    "getCurrentUser": {
+      "method": "GET",
+      "path": "/api/v1/auth/me",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      }
+    },
+    "changePassword": {
+      "method": "PATCH",
+      "path": "/api/v1/auth/change-password",
+      "status": 204
+    },
+    "listUser": {
+      "method": "GET",
+      "path": "/api/v1/users",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "username": "example",
+            "fullName": "example",
+            "role": "ADMIN",
+            "active": true,
+            "version": 0
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getUser": {
+      "method": "GET",
+      "path": "/api/v1/users/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      }
+    },
+    "createUser": {
+      "method": "POST",
+      "path": "/api/v1/users",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "password": "example"
+      }
+    },
+    "updateUser": {
+      "method": "PATCH",
+      "path": "/api/v1/users/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "fullName": "example",
+        "version": 0
+      }
+    },
+    "activateUser": {
+      "method": "PATCH",
+      "path": "/api/v1/users/{id}/activate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "deactivateUser": {
+      "method": "PATCH",
+      "path": "/api/v1/users/{id}/deactivate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "username": "example",
+        "fullName": "example",
+        "role": "ADMIN",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "listCustomer": {
+      "method": "GET",
+      "path": "/api/v1/customers",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "name": "example",
+            "phone": "example",
+            "contactName": "example",
+            "address": "example",
+            "notes": "example",
+            "active": true,
+            "version": 0
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getCustomer": {
+      "method": "GET",
+      "path": "/api/v1/customers/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "active": true,
+        "version": 0
+      }
+    },
+    "createCustomer": {
+      "method": "POST",
+      "path": "/api/v1/customers",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example"
+      }
+    },
+    "updateCustomer": {
+      "method": "PATCH",
+      "path": "/api/v1/customers/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "version": 0
+      }
+    },
+    "activateCustomer": {
+      "method": "PATCH",
+      "path": "/api/v1/customers/{id}/activate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "deactivateCustomer": {
+      "method": "PATCH",
+      "path": "/api/v1/customers/{id}/deactivate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "name": "example",
+        "phone": "example",
+        "contactName": "example",
+        "address": "example",
+        "notes": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "listConcreteType": {
+      "method": "GET",
+      "path": "/api/v1/concrete-types",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "code": "example",
+            "description": "example",
+            "active": true,
+            "version": 0
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getConcreteType": {
+      "method": "GET",
+      "path": "/api/v1/concrete-types/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "code": "example",
+        "description": "example",
+        "active": true,
+        "version": 0
+      }
+    },
+    "createConcreteType": {
+      "method": "POST",
+      "path": "/api/v1/concrete-types",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "code": "example",
+        "description": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "code": "example",
+        "description": "example"
+      }
+    },
+    "updateConcreteType": {
+      "method": "PATCH",
+      "path": "/api/v1/concrete-types/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "code": "example",
+        "description": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "code": "example",
+        "description": "example",
+        "version": 0
+      }
+    },
+    "activateConcreteType": {
+      "method": "PATCH",
+      "path": "/api/v1/concrete-types/{id}/activate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "code": "example",
+        "description": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "deactivateConcreteType": {
+      "method": "PATCH",
+      "path": "/api/v1/concrete-types/{id}/deactivate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "code": "example",
+        "description": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "listDriver": {
+      "method": "GET",
+      "path": "/api/v1/drivers",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "userId": 1,
+            "fullName": "example",
+            "phone": "example",
+            "licenseNumber": "example",
+            "active": true,
+            "version": 0
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getDriver": {
+      "method": "GET",
+      "path": "/api/v1/drivers/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      }
+    },
+    "createDriver": {
+      "method": "POST",
+      "path": "/api/v1/drivers",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "userId": 1,
+        "phone": "example",
+        "licenseNumber": "example"
+      }
+    },
+    "updateDriver": {
+      "method": "PATCH",
+      "path": "/api/v1/drivers/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "phone": "example",
+        "licenseNumber": "example",
+        "version": 0
+      }
+    },
+    "activateDriver": {
+      "method": "PATCH",
+      "path": "/api/v1/drivers/{id}/activate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "deactivateDriver": {
+      "method": "PATCH",
+      "path": "/api/v1/drivers/{id}/deactivate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "listVehicle": {
+      "method": "GET",
+      "path": "/api/v1/vehicles",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "plateNumber": "example",
+            "type": "MIXER",
+            "brand": "example",
+            "model": "example",
+            "capacity": 10.0,
+            "boomLengthMeters": 10.0,
+            "status": "AVAILABLE",
+            "active": true,
+            "currentDriver": "example",
+            "version": 0
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getVehicle": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      }
+    },
+    "createVehicle": {
+      "method": "POST",
+      "path": "/api/v1/vehicles",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      },
+      "request": {
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0
+      }
+    },
+    "updateVehicle": {
+      "method": "PATCH",
+      "path": "/api/v1/vehicles/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      },
+      "request": {
+        "plateNumber": "example",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "version": 0
+      }
+    },
+    "activateVehicle": {
+      "method": "PATCH",
+      "path": "/api/v1/vehicles/{id}/activate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "deactivateVehicle": {
+      "method": "PATCH",
+      "path": "/api/v1/vehicles/{id}/deactivate",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "resetPassword": {
+      "method": "POST",
+      "path": "/api/v1/users/{id}/reset-password",
+      "status": 204
+    },
+    "getCustomerOrders": {
+      "method": "GET",
+      "path": "/api/v1/customers/{id}/orders",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "orderNumber": "example",
+            "customer": {
+              "id": 1,
+              "name": "example",
+              "phone": "example",
+              "contactName": "example",
+              "address": "example",
+              "notes": "example",
+              "active": true,
+              "version": 0
+            },
+            "concreteType": {
+              "id": 1,
+              "code": "example",
+              "description": "example",
+              "active": true,
+              "version": 0
+            },
+            "requestedQuantity": 10.0,
+            "serviceType": "MIXER_ONLY",
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "contactName": "example",
+            "contactPhone": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "notes": "example",
+            "plannedQuantity": 10.0,
+            "deliveredQuantity": 10.0,
+            "remainingQuantity": 10.0,
+            "unallocatedQuantity": 10.0,
+            "status": "CREATED",
+            "createdAt": "2026-12-01T08:00:00Z",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getAvailableVehicles": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/available",
+      "status": 200,
+      "response": [
+        {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER",
+          "brand": "example",
+          "model": "example",
+          "capacity": 10.0,
+          "boomLengthMeters": 10.0,
+          "status": "AVAILABLE",
+          "active": true,
+          "currentDriver": "example",
+          "version": 0
+        }
+      ]
+    },
+    "assignDriver": {
+      "method": "POST",
+      "path": "/api/v1/vehicles/{id}/driver-assignments",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "startedAt": "2026-12-01T08:00:00Z",
+        "endedAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "driverId": 1,
+        "version": 0
+      }
+    },
+    "getDriverHistory": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}/driver-assignments",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "startedAt": "2026-12-01T08:00:00Z",
+            "endedAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "unassignDriver": {
+      "method": "POST",
+      "path": "/api/v1/vehicles/{id}/unassign-driver",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "getVehicleTrips": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}/trips",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getDriverTrips": {
+      "method": "GET",
+      "path": "/api/v1/drivers/{id}/trips",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getDriverVehicleHistory": {
+      "method": "GET",
+      "path": "/api/v1/drivers/{id}/vehicles",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "startedAt": "2026-12-01T08:00:00Z",
+            "endedAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getDriverStatistics": {
+      "method": "GET",
+      "path": "/api/v1/drivers/{id}/statistics",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "getVehicleBreakdowns": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}/breakdowns",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "description": "example",
+            "status": "REPORTED",
+            "reportedBy": 1,
+            "reportedAt": "2026-12-01T08:00:00Z",
+            "repairNotes": "example",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getAllOrders": {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "orderNumber": "example",
+            "customer": {
+              "id": 1,
+              "name": "example",
+              "phone": "example",
+              "contactName": "example",
+              "address": "example",
+              "notes": "example",
+              "active": true,
+              "version": 0
+            },
+            "concreteType": {
+              "id": 1,
+              "code": "example",
+              "description": "example",
+              "active": true,
+              "version": 0
+            },
+            "requestedQuantity": 10.0,
+            "serviceType": "MIXER_ONLY",
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "contactName": "example",
+            "contactPhone": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "notes": "example",
+            "plannedQuantity": 10.0,
+            "deliveredQuantity": 10.0,
+            "remainingQuantity": 10.0,
+            "unallocatedQuantity": 10.0,
+            "status": "CREATED",
+            "createdAt": "2026-12-01T08:00:00Z",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getOrderById": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderNumber": "example",
+        "customer": {
+          "id": 1,
+          "name": "example",
+          "phone": "example",
+          "contactName": "example",
+          "address": "example",
+          "notes": "example",
+          "active": true,
+          "version": 0
+        },
+        "concreteType": {
+          "id": 1,
+          "code": "example",
+          "description": "example",
+          "active": true,
+          "version": 0
+        },
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "plannedQuantity": 10.0,
+        "deliveredQuantity": 10.0,
+        "remainingQuantity": 10.0,
+        "unallocatedQuantity": 10.0,
+        "status": "CREATED",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      }
+    },
+    "createOrder": {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "orderNumber": "example",
+        "customer": {
+          "id": 1,
+          "name": "example",
+          "phone": "example",
+          "contactName": "example",
+          "address": "example",
+          "notes": "example",
+          "active": true,
+          "version": 0
+        },
+        "concreteType": {
+          "id": 1,
+          "code": "example",
+          "description": "example",
+          "active": true,
+          "version": 0
+        },
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "plannedQuantity": 10.0,
+        "deliveredQuantity": 10.0,
+        "remainingQuantity": 10.0,
+        "unallocatedQuantity": 10.0,
+        "status": "CREATED",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "customerId": 1,
+        "concreteTypeId": 1,
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "initialTrips": [
+          {
+            "vehicleId": 1,
+            "plannedQuantity": 10.0
+          }
+        ],
+        "initialPump": {
+          "vehicleId": 1,
+          "scheduledAt": "2026-12-01T08:00:00Z"
+        }
+      }
+    },
+    "updateOrder": {
+      "method": "PATCH",
+      "path": "/api/v1/orders/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderNumber": "example",
+        "customer": {
+          "id": 1,
+          "name": "example",
+          "phone": "example",
+          "contactName": "example",
+          "address": "example",
+          "notes": "example",
+          "active": true,
+          "version": 0
+        },
+        "concreteType": {
+          "id": 1,
+          "code": "example",
+          "description": "example",
+          "active": true,
+          "version": 0
+        },
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "plannedQuantity": 10.0,
+        "deliveredQuantity": 10.0,
+        "remainingQuantity": 10.0,
+        "unallocatedQuantity": 10.0,
+        "status": "CREATED",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "version": 0
+      }
+    },
+    "reviseQuantity": {
+      "method": "POST",
+      "path": "/api/v1/orders/{id}/quantity-revisions",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderNumber": "example",
+        "customer": {
+          "id": 1,
+          "name": "example",
+          "phone": "example",
+          "contactName": "example",
+          "address": "example",
+          "notes": "example",
+          "active": true,
+          "version": 0
+        },
+        "concreteType": {
+          "id": 1,
+          "code": "example",
+          "description": "example",
+          "active": true,
+          "version": 0
+        },
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "plannedQuantity": 10.0,
+        "deliveredQuantity": 10.0,
+        "remainingQuantity": 10.0,
+        "unallocatedQuantity": 10.0,
+        "status": "CREATED",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "newQuantity": 10.0,
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "getQuantityHistory": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}/quantity-revisions",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "oldQuantity": 10.0,
+            "newQuantity": 10.0,
+            "reason": "example",
+            "createdAt": "2026-12-01T08:00:00Z",
+            "createdBy": 1
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "cancelOrder": {
+      "method": "POST",
+      "path": "/api/v1/orders/{id}/cancel",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderNumber": "example",
+        "customer": {
+          "id": 1,
+          "name": "example",
+          "phone": "example",
+          "contactName": "example",
+          "address": "example",
+          "notes": "example",
+          "active": true,
+          "version": 0
+        },
+        "concreteType": {
+          "id": 1,
+          "code": "example",
+          "description": "example",
+          "active": true,
+          "version": 0
+        },
+        "requestedQuantity": 10.0,
+        "serviceType": "MIXER_ONLY",
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "contactName": "example",
+        "contactPhone": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "notes": "example",
+        "plannedQuantity": 10.0,
+        "deliveredQuantity": 10.0,
+        "remainingQuantity": 10.0,
+        "unallocatedQuantity": 10.0,
+        "status": "CREATED",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "getOrderTrips": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}/trips",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getOrderStatusHistory": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}/status-history",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "previousStatus": "example",
+            "newStatus": "example",
+            "changedBy": 1,
+            "changedAt": "2026-12-01T08:00:00Z",
+            "reason": "example"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getOrderSummary": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}/summary",
+      "status": 200,
+      "response": {
+        "order": {
+          "id": 1,
+          "orderNumber": "example",
+          "customer": {
+            "id": 1,
+            "name": "example",
+            "phone": "example",
+            "contactName": "example",
+            "address": "example",
+            "notes": "example",
+            "active": true,
+            "version": 0
+          },
+          "concreteType": {
+            "id": 1,
+            "code": "example",
+            "description": "example",
+            "active": true,
+            "version": 0
+          },
+          "requestedQuantity": 10.0,
+          "serviceType": "MIXER_ONLY",
+          "scheduledAt": "2026-12-01T08:00:00Z",
+          "contactName": "example",
+          "contactPhone": "example",
+          "deliveryAddress": "example",
+          "latitude": 41.99,
+          "longitude": 41.99,
+          "notes": "example",
+          "plannedQuantity": 10.0,
+          "deliveredQuantity": 10.0,
+          "remainingQuantity": 10.0,
+          "unallocatedQuantity": 10.0,
+          "status": "CREATED",
+          "createdAt": "2026-12-01T08:00:00Z",
+          "version": 0,
+          "allowedActions": [
+            "example"
+          ]
+        },
+        "trips": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "pumpAssignments": [
+          {
+            "id": 1,
+            "orderId": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ]
+      }
+    },
+    "getAllTrips": {
+      "method": "GET",
+      "path": "/api/v1/trips",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getTripById": {
+      "method": "GET",
+      "path": "/api/v1/trips/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      }
+    },
+    "createTrip": {
+      "method": "POST",
+      "path": "/api/v1/orders/{orderId}/trips",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "vehicleId": 1,
+        "plannedQuantity": 10.0
+      }
+    },
+    "updateTripPlan": {
+      "method": "PATCH",
+      "path": "/api/v1/trips/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "plannedQuantity": 10.0,
+        "version": 0
+      }
+    },
+    "reassignVehicle": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/reassign",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "vehicleId": 1,
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "markAtPlant": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/at-plant",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "loadConcrete": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/load",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "loadedQuantity": 10.0,
+        "version": 0
+      }
+    },
+    "departTrip": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/depart",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "version": 0
+      }
+    },
+    "arriveAtSite": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/arrive",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "version": 0
+      }
+    },
+    "deliverConcrete": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/deliver",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "deliveredQuantity": 10.0,
+        "notes": "example",
+        "version": 0
+      }
+    },
+    "startReturn": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/return",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "completeTrip": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/complete",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "cancelTrip": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/cancel",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "resolveTripInterruption": {
+      "method": "POST",
+      "path": "/api/v1/trips/{id}/resolve-interruption",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      },
+      "request": {
+        "reason": "example",
+        "version": 0,
+        "returnedQuantity": 10.0,
+        "wastedQuantity": 10.0
+      }
+    },
+    "getTripHistory": {
+      "method": "GET",
+      "path": "/api/v1/trips/{id}/status-history",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "previousStatus": "example",
+            "newStatus": "example",
+            "changedBy": 1,
+            "changedAt": "2026-12-01T08:00:00Z",
+            "reason": "example"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getPumpAssignments": {
+      "method": "GET",
+      "path": "/api/v1/pump-assignments",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "orderId": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getPumpAssignment": {
+      "method": "GET",
+      "path": "/api/v1/pump-assignments/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      }
+    },
+    "getOrderPumps": {
+      "method": "GET",
+      "path": "/api/v1/orders/{id}/pump-assignments",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "orderId": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "assignPump": {
+      "method": "POST",
+      "path": "/api/v1/orders/{id}/pump-assignments",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "vehicleId": 1,
+        "scheduledAt": "2026-12-01T08:00:00Z"
+      }
+    },
+    "pumpDepart": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/depart",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpArrive": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/arrive",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpStartService": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/start-service",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpFinishService": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/finish-service",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpReturn": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/return",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpComplete": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/complete",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "pumpCancel": {
+      "method": "POST",
+      "path": "/api/v1/pump-assignments/{id}/cancel",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "orderId": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "scheduledAt": "2026-12-01T08:00:00Z",
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "getAllBreakdowns": {
+      "method": "GET",
+      "path": "/api/v1/breakdowns",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "description": "example",
+            "status": "REPORTED",
+            "reportedBy": 1,
+            "reportedAt": "2026-12-01T08:00:00Z",
+            "repairNotes": "example",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getBreakdownById": {
+      "method": "GET",
+      "path": "/api/v1/breakdowns/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "description": "example",
+        "status": "REPORTED",
+        "reportedBy": 1,
+        "reportedAt": "2026-12-01T08:00:00Z",
+        "repairNotes": "example",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      }
+    },
+    "reportBreakdown": {
+      "method": "POST",
+      "path": "/api/v1/vehicles/{id}/breakdowns",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "description": "example",
+        "status": "REPORTED",
+        "reportedBy": 1,
+        "reportedAt": "2026-12-01T08:00:00Z",
+        "repairNotes": "example",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "description": "example",
+        "latitude": 41.99,
+        "longitude": 41.99
+      }
+    },
+    "report_repair": {
+      "method": "POST",
+      "path": "/api/v1/breakdowns/{id}/report-repair",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "description": "example",
+        "status": "REPORTED",
+        "reportedBy": 1,
+        "reportedAt": "2026-12-01T08:00:00Z",
+        "repairNotes": "example",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "notes": "example",
+        "version": 0
+      }
+    },
+    "approve_repair": {
+      "method": "POST",
+      "path": "/api/v1/breakdowns/{id}/approve-repair",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "description": "example",
+        "status": "REPORTED",
+        "reportedBy": 1,
+        "reportedAt": "2026-12-01T08:00:00Z",
+        "repairNotes": "example",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "version": 0
+      }
+    },
+    "reject_repair": {
+      "method": "POST",
+      "path": "/api/v1/breakdowns/{id}/reject-repair",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "description": "example",
+        "status": "REPORTED",
+        "reportedBy": 1,
+        "reportedAt": "2026-12-01T08:00:00Z",
+        "repairNotes": "example",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ]
+      },
+      "request": {
+        "reason": "example",
+        "version": 0
+      }
+    },
+    "getMyProfile": {
+      "method": "GET",
+      "path": "/api/v1/driver/me",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "userId": 1,
+        "fullName": "example",
+        "phone": "example",
+        "licenseNumber": "example",
+        "active": true,
+        "version": 0
+      }
+    },
+    "getMyVehicle": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/vehicle",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "plateNumber": "example",
+        "type": "MIXER",
+        "brand": "example",
+        "model": "example",
+        "capacity": 10.0,
+        "boomLengthMeters": 10.0,
+        "status": "AVAILABLE",
+        "active": true,
+        "currentDriver": "example",
+        "version": 0
+      }
+    },
+    "getMyDashboard": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/dashboard",
+      "status": 200,
+      "response": {
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "vehicle": "example",
+        "currentTrip": "example",
+        "currentPumpAssignment": "example",
+        "todayCompletedTrips": 1,
+        "todayDeliveredQuantity": 10.0
+      }
+    },
+    "getMyTrips": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/trips",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getMyCurrentTrip": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/trips/current",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "tripNumber": "example",
+        "orderId": 1,
+        "orderNumber": "example",
+        "customerName": "example",
+        "concreteType": "example",
+        "deliveryAddress": "example",
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "vehicle": {
+          "id": 1,
+          "plateNumber": "example",
+          "type": "MIXER"
+        },
+        "driver": {
+          "id": 1,
+          "fullName": "example"
+        },
+        "plannedQuantity": 10.0,
+        "loadedQuantity": 41.99,
+        "deliveredQuantity": 41.99,
+        "status": "ASSIGNED",
+        "version": 0,
+        "allowedActions": [
+          "example"
+        ],
+        "assignedAt": "2026-12-01T08:00:00Z",
+        "loadedAt": "2026-12-01T08:00:00Z",
+        "deliveredAt": "2026-12-01T08:00:00Z"
+      }
+    },
+    "getMyPumpJobs": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/pump-assignments",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "orderId": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getMyBreakdowns": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/breakdowns",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "description": "example",
+            "status": "REPORTED",
+            "reportedBy": 1,
+            "reportedAt": "2026-12-01T08:00:00Z",
+            "repairNotes": "example",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getMyHistory": {
+      "method": "GET",
+      "path": "/api/v1/driver/me/history",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "updateMyLocation": {
+      "method": "POST",
+      "path": "/api/v1/driver/me/location",
+      "status": 204
+    },
+    "getAllLiveLocations": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/locations",
+      "status": 200,
+      "response": [
+        {
+          "vehicleId": 1,
+          "latitude": 41.99,
+          "longitude": 41.99,
+          "accuracy": 10.0,
+          "speed": 10.0,
+          "recordedAt": "2026-12-01T08:00:00Z",
+          "receivedAt": "2026-12-01T08:00:00Z"
+        }
+      ]
+    },
+    "getVehicleLocation": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}/location",
+      "status": 200,
+      "response": {
+        "vehicleId": 1,
+        "latitude": 41.99,
+        "longitude": 41.99,
+        "accuracy": 10.0,
+        "speed": 10.0,
+        "recordedAt": "2026-12-01T08:00:00Z",
+        "receivedAt": "2026-12-01T08:00:00Z"
+      }
+    },
+    "getLocationHistory": {
+      "method": "GET",
+      "path": "/api/v1/vehicles/{id}/location-history",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "vehicleId": 1,
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "accuracy": 10.0,
+            "speed": 10.0,
+            "recordedAt": "2026-12-01T08:00:00Z",
+            "receivedAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getLiveDispatch": {
+      "method": "GET",
+      "path": "/api/v1/dispatch/live",
+      "status": 200,
+      "response": {
+        "trips": [
+          {
+            "id": 1,
+            "tripNumber": "example",
+            "orderId": 1,
+            "orderNumber": "example",
+            "customerName": "example",
+            "concreteType": "example",
+            "deliveryAddress": "example",
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "plannedQuantity": 10.0,
+            "loadedQuantity": 41.99,
+            "deliveredQuantity": 41.99,
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ],
+            "assignedAt": "2026-12-01T08:00:00Z",
+            "loadedAt": "2026-12-01T08:00:00Z",
+            "deliveredAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "pumpAssignments": [
+          {
+            "id": 1,
+            "orderId": 1,
+            "vehicle": {
+              "id": 1,
+              "plateNumber": "example",
+              "type": "MIXER"
+            },
+            "driver": {
+              "id": 1,
+              "fullName": "example"
+            },
+            "scheduledAt": "2026-12-01T08:00:00Z",
+            "status": "ASSIGNED",
+            "version": 0,
+            "allowedActions": [
+              "example"
+            ]
+          }
+        ],
+        "locations": [
+          {
+            "vehicleId": 1,
+            "latitude": 41.99,
+            "longitude": 41.99,
+            "accuracy": 10.0,
+            "speed": 10.0,
+            "recordedAt": "2026-12-01T08:00:00Z",
+            "receivedAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      }
+    },
+    "getAdminDashboard": {
+      "method": "GET",
+      "path": "/api/v1/dashboard/admin",
+      "status": 200,
+      "response": {
+        "todayOrders": 1,
+        "activeOrders": 1,
+        "completedOrders": 1,
+        "cancelledOrders": 1,
+        "todayDeliveredQuantity": 10.0,
+        "totalVehicles": 1,
+        "availableVehicles": 1,
+        "reservedVehicles": 1,
+        "busyVehicles": 1,
+        "brokenVehicles": 1,
+        "repairPendingVehicles": 1,
+        "inactiveVehicles": 1
+      }
+    },
+    "getOfficeDashboard": {
+      "method": "GET",
+      "path": "/api/v1/dashboard/office",
+      "status": 200,
+      "response": {
+        "todayOrders": 1,
+        "activeOrders": 1,
+        "completedOrders": 1,
+        "cancelledOrders": 1,
+        "todayDeliveredQuantity": 10.0,
+        "totalVehicles": 1,
+        "availableVehicles": 1,
+        "reservedVehicles": 1,
+        "busyVehicles": 1,
+        "brokenVehicles": 1,
+        "repairPendingVehicles": 1,
+        "inactiveVehicles": 1
+      }
+    },
+    "reportOrders": {
+      "method": "GET",
+      "path": "/api/v1/reports/orders",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportDeliveries": {
+      "method": "GET",
+      "path": "/api/v1/reports/deliveries",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportVehicles": {
+      "method": "GET",
+      "path": "/api/v1/reports/vehicles",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportDrivers": {
+      "method": "GET",
+      "path": "/api/v1/reports/drivers",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportCustomers": {
+      "method": "GET",
+      "path": "/api/v1/reports/customers",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportBreakdowns": {
+      "method": "GET",
+      "path": "/api/v1/reports/breakdowns",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "reportConcreteConsumption": {
+      "method": "GET",
+      "path": "/api/v1/reports/concrete-consumption",
+      "status": 200,
+      "response": {
+        "from": "example",
+        "to": "example",
+        "rows": [
+          {
+            "id": 1,
+            "label": "example",
+            "orderCount": 1,
+            "tripCount": 1,
+            "deliveredQuantity": 10.0,
+            "breakdownCount": 1
+          }
+        ],
+        "totalDeliveredQuantity": 10.0
+      }
+    },
+    "exportDeliveryReport": {
+      "method": "GET",
+      "path": "/api/v1/reports/deliveries/export",
+      "status": 200
+    },
+    "getMyNotifications": {
+      "method": "GET",
+      "path": "/api/v1/notifications",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "type": "example",
+            "title": "example",
+            "message": "example",
+            "resourceType": "example",
+            "resourceId": 1,
+            "read": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getUnreadCount": {
+      "method": "GET",
+      "path": "/api/v1/notifications/unread-count",
+      "status": 200,
+      "response": {
+        "count": 1
+      }
+    },
+    "markAsRead": {
+      "method": "PATCH",
+      "path": "/api/v1/notifications/{id}/read",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "type": "example",
+        "title": "example",
+        "message": "example",
+        "resourceType": "example",
+        "resourceId": 1,
+        "read": true,
+        "createdAt": "2026-12-01T08:00:00Z"
+      }
+    },
+    "markAllAsRead": {
+      "method": "PATCH",
+      "path": "/api/v1/notifications/read-all",
+      "status": 204
+    },
+    "getAuditLogs": {
+      "method": "GET",
+      "path": "/api/v1/audit-logs",
+      "status": 200,
+      "response": {
+        "content": [
+          {
+            "id": 1,
+            "actorId": 1,
+            "action": "example",
+            "resourceType": "example",
+            "resourceId": 1,
+            "createdAt": "2026-12-01T08:00:00Z",
+            "reason": "example"
+          }
+        ],
+        "page": 1,
+        "size": 1,
+        "totalElements": 1,
+        "totalPages": 1
+      }
+    },
+    "getAuditLog": {
+      "method": "GET",
+      "path": "/api/v1/audit-logs/{id}",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "actorId": 1,
+        "action": "example",
+        "resourceType": "example",
+        "resourceId": 1,
+        "createdAt": "2026-12-01T08:00:00Z",
+        "reason": "example"
+      }
+    }
+  }
+}
